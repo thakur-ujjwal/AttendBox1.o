@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>AttendBOX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="main">
+         <div id="header">
+                <div class="navbar" id="logo"><h3>AttendBOX</h3></div>
+                
+                        <ul class="navbar" ><a href="index.html">Home</a></ul>
+                        <ul class="navbar" ><a href="./indexContact.html">Contact</a></ul>
+                        <ul class="navbar" ><a href="./indexLog.html">Login</a></ul>
+                        <ul class="navbar" id="theme" ><button id="themeBtn" aria-label="Toggle theme">🌙</button></ul>
+        </div>
+        <div id="fakeHeader"></div>
+    </div>
+        <!-- <div id="fakeheader"></div> -->
+
+        <div id="page1">
+            <div class="container">
+                <div class="form">
+                    <select id="classSelect" required>
+                        <option value="bca" style="color: black;">BCA</option>
+                        <option value="mca" style="color: black;">MCA</option>
+                    </select>
+                </div>
+
+                <div class="form">
+                     <input type="date" id="attendanceDate" required >
+                </div>
+
+                <div>
+                <table class="attendance-table">
+                <thead>
+                    <tr>
+                    <th>ROLL No</th>    
+                    <th>STUDENT</th>
+                    <th>PRESENT</th>
+                    <th>ABSENT</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <td>Student 1</td>
+                    <td><input type="radio" name="attendance1" value="present"></td>
+                    <td><input type="radio" name="attendance1" value="absent"></td>
+                    </tr>
+                </tbody>
+                </table>
+                </div>
+                <div class="form">
+                  <button id="btn1">SUBMIT</button></div>
+                </div>
+        </div>
+        
+        <div id="recordsPage">
+          <div class="container">
+            <h3 id="recordsView">View Attendance Records</h3>
+
+            <div class="form">
+              <select id="recordsClassSelect">
+                <option value="">All Classes</option>
+                <option value="bca">BCA</option>
+                <option value="mca">MCA</option>
+              </select>
+            </div>
+
+            <div class="form">
+              <input type="date" id="recordsDate" />
+            </div>
+
+            <div class="form">
+              <button class="btn2">VIEW RECORDS</button>
+            </div>
+
+            <div class="table-wrap">
+              <table class="attendance-table" id="recordsTable">
+                <thead>
+                  <tr>
+                    <th>Roll No</th>
+                    <th>Student</th>
+                    <th>Class</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                 <p>Records</p>
+                </tbody>
+              </table>
+            </div>
+
+          </div>
+        </div> 
+
+        <script src="main.js"></script>
+</body>
+</html>

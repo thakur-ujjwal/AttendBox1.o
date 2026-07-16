@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+    <link rel="stylesheet" href="styleLog.css">
+    <!-- <script src="main.js"></script> -->
+</head>
+<body>
+    <div id="logo"><h2>AttendBOX</h2></div>
+     <!-- <div id="menu">
+        <button>
+        <span>1</span>
+        <span>2</span>
+        <span>3</span>
+        </button>
+    </div> -->
+    <form class="form" onsubmit="return validateForm()">
+        <h1 id="login">LOGIN</h1>
+        <input type="name" name="name" class="box" placeholder="Enter username.." id="userName">
+        <p id="nameError" class="error"></p>
+        <input type="password" name="password" class="box" placeholder="Enter password" id="password">
+        <p id="passError" class="error"></p>
+        <input type="submit" id="submit" value="LOGIN">
+    </form>
+    <script src="mainLog.js"></script>
+</body>
+</html>
